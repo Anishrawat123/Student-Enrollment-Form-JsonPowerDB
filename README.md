@@ -102,11 +102,25 @@ This project was developed as a micro project for Login2Explore JsonPowerDB trai
 
 ### Student Enrollment Form
 
-![Student Form](Screenshorts/1.png)
+![Student Form](screenshorts/1.png)
 
+------------------
+
+
+
+![JPDB](screenshorts/2.png)
+
+----------------------------------------------------
+![JPDB](screenshorts/3.png)
+
+------------------------------------------------------
+
+![JPDB](screenshorts/4.png)
+
+---------------------------------------------------
 ### JsonPowerDB Database
 
-![JPDB](Screenshorts/2.png)
+![JPDB](screenshorts/5.png)
 
 ## Sources
 
@@ -122,4 +136,3 @@ This project was developed as a micro project for Login2Explore JsonPowerDB trai
 
 Anish Rawat
 
-Student | Aspiring Software Developer
